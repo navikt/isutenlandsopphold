@@ -19,6 +19,8 @@ Applikasjon for team iSyfo for vedtak av søknader om å beholde sykepenger unde
 
 ## Lokal utvikling
 
+Krever JDK 25.
+
 1. Start en lokal Postgres-database med Docker Compose:
 
    ```bash
